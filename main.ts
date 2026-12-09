@@ -120,11 +120,7 @@ const SCOUT_MIN_COINS = 26;
 const SCOUT_SIZE = 14_000_000n; // ~0.014 SOL
 const SCOUT_RQ_LO = 3;
 const SCOUT_RQ_HI = 60;
-const SCOUT_CREATED_MIN = 150; // start scouting only once 150 coins exist:
-// the scout is a backstop for a slow window, not an early accelerator.
-// Scouting too early buys 26 tiny positions before normal entries ramp
-// up and drags PnL by ~0.10 SOL in fees; by 150 creates the normal lane
-// has had its chance and the floor still has time to fill.
+const SCOUT_CREATED_MIN = 50; // start scouting once 50 coins exist
 
 interface Coin {
   mint: string;
